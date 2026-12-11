@@ -13,7 +13,7 @@
 
 ---
 
-## English
+
 
 AQJ SysCare identifies your computer, checks it in 14 areas at once, gives it a health score, and repairs only what you approve. Reversible changes can be undone, and a restore point (Windows) or Timeshift snapshot (Linux) is created before system-level repairs.
 
@@ -47,7 +47,7 @@ Also included: one-click repair tools, an HTML report, action history with undo 
 
 <div dir="rtl">
 
-## العربية
+
 
 يتعرّف AQJ SysCare على جهازك، ويفحصه في 14 مجالاً دفعة واحدة، ويعطيه درجة صحة، ولا يصلح إلا ما توافق عليه. التغييرات القابلة للتراجع يمكن التراجع عنها، وتُنشأ نقطة استعادة (ويندوز) أو لقطة Timeshift (لينكس) قبل إصلاحات النظام.
 
